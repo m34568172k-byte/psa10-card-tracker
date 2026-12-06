@@ -1,0 +1,11 @@
+{
+  "name": "PSA10仕入れ候補ウォッチ",
+  "short_name": "PSA10ウォッチ",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#245bd6",
+  "icons": [{"src":"apple-touch-icon.png","sizes":"180x180","type":"image/png","purpose":"any"}, {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"maskable"}]
+}
